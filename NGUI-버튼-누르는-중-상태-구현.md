@@ -1,0 +1,1 @@
+[드래그, NGUI 버튼 누르는 중 상태 구현](http://blog.naver.com/PostView.nhn?blogId=khaetnim&logNo=100162149618)
