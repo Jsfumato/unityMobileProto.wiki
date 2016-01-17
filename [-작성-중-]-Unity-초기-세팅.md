@@ -1,5 +1,6 @@
-1. 유니티 버전을 맞출 것
-2. meta 포맷을 force text로 설정하는 것. 이렇게 함으로서 prefab이나 scene과 같은 바이너리 포맷 파일을 텍스트로 확인할 수 있다.
+1. 유니티 버전을 반드시 통일할 것
+2. push할 때는 꼭 meta 파일을 같이 Push할 것
+3. meta 포맷을 force text로 설정하는 것. 이렇게 함으로서 prefab이나 scene과 같은 바이너리 포맷 파일을 텍스트로 확인할 수 있다.
 
 force text 설정은 [Menu] ­> [Edit] ­> [Project Settings] ­> [Editor]를 연 다음 [Asset Serialization]를 [Force Text]로 변경
 
@@ -36,4 +37,3 @@ Icon?
 ehthumbs.db
 Thumbs.db
 
-3. push할 때는 꼭 meta 파일을 같이 Push할 것
