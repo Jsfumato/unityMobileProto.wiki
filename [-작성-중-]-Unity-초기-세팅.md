@@ -6,18 +6,15 @@ force text 설정은 [Menu] ­> [Edit] ­> [Project Settings] ­> [Editor]를 �
 git으로 관리하는 경우에는 다음 항목을 ignore에 추가해야한다. 이 항목은 뭔가 바뀔 때마다
 갱신되는 데다가 .meta와 소스 코드만 있다면 문제없이 돌아가는 부분들이다.
 
-# =============== #
-# Unity generated #
-# =============== #
+
+###Unity generated
 Temp/
 Obj/
 UnityGenerated/
 Library/
 Assets/AssetStoreTools*
 
-# ===================================== #
-# Visual Studio / MonoDevelop generated #
-# ===================================== #
+###Visual Studio / MonoDevelop generated
 ExportedObj/
 *.svd
 *.userprefs
@@ -29,9 +26,7 @@ ExportedObj/
 *.unityproj
 *.booproj
 
-# ============ #
-# OS generated #
-# ============ #
+###OS generated
 .DS_Store
 .DS_Store?
 ._*
